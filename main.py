@@ -15,7 +15,6 @@ OUTPUT_PATH = os.path.join(OUTPUT_DIR, "entry.txt")
 def main():
     if not os.path.isdir(OUTPUT_DIR):
         os.makedirs(OUTPUT_DIR, mode=0o755, exist_ok=True)
-        os.chmod(OUTPUT_DIR, 0o755)
     with open(OUTPUT_PATH, "w", encoding="utf-8", newline="") as f:
         f.write(BATTERY_EMOJI)
     os.chmod(OUTPUT_PATH, 0o644)
